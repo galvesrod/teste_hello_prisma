@@ -1,3 +1,4 @@
+import 'dotenv/config'; //ADICIONE ESSA IMPORTAÇÃO
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
 
